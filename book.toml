@@ -1,0 +1,17 @@
+[book]
+title = "COMPSCI 713 Exam Study Guide"
+authors = ["BriceLucifer"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+mathjax-support = true
+
+[output.html.fold]
+enable = true
+level = 1
